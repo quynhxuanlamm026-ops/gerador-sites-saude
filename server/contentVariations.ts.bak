@@ -1,0 +1,217 @@
+/**
+ * Variações de conteúdo para tornar cada site único
+ */
+
+export interface ContentVariation {
+  heroTitle: string;
+  heroSubtitle: string;
+  ctaButton: string;
+  sectionTitle: string;
+  aboutTitle: string;
+  aboutText: string;
+  services: Array<{
+    icon: string;
+    title: string;
+    description: string;
+  }>;
+  features: string[];
+  metaDescription: string;
+  metaKeywords: string;
+}
+
+const heroTitles = [
+  'Sua saúde em dia!',
+  'Cuide da sua saúde com qualidade',
+  'Planos de saúde para você e sua família',
+  'Saúde e bem-estar ao seu alcance',
+  'Proteção completa para sua saúde',
+  'Seu plano de saúde ideal está aqui',
+  'Cuidando da sua saúde com excelência',
+  'Saúde de qualidade para todos'
+];
+
+const heroSubtitles = [
+  'Oferecemos os melhores planos de saúde com atendimento personalizado e tecnologia de ponta para você e sua família.',
+  'Encontre o plano de saúde perfeito com cobertura completa e atendimento humanizado.',
+  'Acesso a uma rede credenciada de qualidade com os melhores profissionais da saúde.',
+  'Planos personalizados que cabem no seu bolso e atendem todas as suas necessidades.',
+  'Conte com uma equipe especializada para cuidar da sua saúde e da sua família.',
+  'Soluções em saúde com cobertura nacional e atendimento diferenciado.',
+  'Tenha tranquilidade com planos completos e preços acessíveis.'
+];
+
+const ctaButtons = [
+  'COTAR PLANOS',
+  'SOLICITAR COTAÇÃO',
+  'FAZER SIMULAÇÃO',
+  'CONSULTAR VALORES',
+  'CONTRATAR AGORA',
+  'SAIBA MAIS',
+  'FALE CONOSCO',
+  'QUERO CONTRATAR'
+];
+
+const sectionTitles = [
+  'Nossas Soluções',
+  'Nossos Serviços',
+  'O que Oferecemos',
+  'Conheça Nossos Planos',
+  'Planos Disponíveis',
+  'Nossas Opções',
+  'Escolha seu Plano'
+];
+
+const aboutTitles = [
+  'Quem Somos',
+  'Sobre Nós',
+  'Nossa História',
+  'Conheça Nossa Empresa',
+  'Por que Escolher-nos',
+  'Nossa Missão'
+];
+
+const aboutTexts = [
+  'Somos uma plataforma que disponibiliza serviços de gerenciamento de Plano de Saúde automatizado para maior eficiência, com atendimento personalizado e tecnologia de ponta.',
+  'Atuamos no mercado de saúde suplementar oferecendo as melhores soluções em planos de saúde para pessoas físicas, famílias e empresas.',
+  'Nossa missão é facilitar o acesso a planos de saúde de qualidade, conectando você às melhores operadoras do mercado.',
+  'Trabalhamos com as principais operadoras de saúde do país, oferecendo planos personalizados para cada perfil e necessidade.',
+  'Somos especialistas em saúde suplementar, comprometidos em encontrar o plano ideal que atenda suas expectativas e orçamento.',
+  'Com anos de experiência no mercado, oferecemos consultoria especializada para escolha do melhor plano de saúde.'
+];
+
+const servicesVariations = [
+  [
+    {
+      icon: '📋',
+      title: 'Plano Individual',
+      description: 'Tenha a tranquilidade de poder contar com o atendimento médico de alto padrão quando precisar.'
+    },
+    {
+      icon: '👨‍👩‍👧‍👦',
+      title: 'Plano Familiar',
+      description: 'Cuidando de quem você mais ama com a melhor cobertura e preços especiais para famílias.'
+    },
+    {
+      icon: '🏢',
+      title: 'Plano Empresarial',
+      description: 'Ofereça benefícios de saúde de qualidade para seus colaboradores e aumente a produtividade.'
+    }
+  ],
+  [
+    {
+      icon: '🏥',
+      title: 'Cobertura Completa',
+      description: 'Acesso a consultas, exames, internações e cirurgias com a melhor rede credenciada.'
+    },
+    {
+      icon: '💊',
+      title: 'Medicamentos',
+      description: 'Cobertura para medicamentos e tratamentos especiais conforme regulamentação da ANS.'
+    },
+    {
+      icon: '🚑',
+      title: 'Urgência e Emergência',
+      description: 'Atendimento 24 horas para situações de urgência e emergência em todo território nacional.'
+    }
+  ],
+  [
+    {
+      icon: '👨‍⚕️',
+      title: 'Consultas',
+      description: 'Acesso ilimitado a consultas com clínicos gerais e especialistas da rede credenciada.'
+    },
+    {
+      icon: '🔬',
+      title: 'Exames',
+      description: 'Realização de exames laboratoriais e de imagem com tecnologia de ponta.'
+    },
+    {
+      icon: '🏥',
+      title: 'Internações',
+      description: 'Cobertura para internações hospitalares, cirurgias e tratamentos intensivos.'
+    }
+  ],
+  [
+    {
+      icon: '💼',
+      title: 'Para Empresas',
+      description: 'Planos corporativos com condições especiais e gestão simplificada para sua empresa.'
+    },
+    {
+      icon: '👤',
+      title: 'Para Você',
+      description: 'Planos individuais com cobertura personalizada e valores que cabem no seu orçamento.'
+    },
+    {
+      icon: '❤️',
+      title: 'Para Família',
+      description: 'Proteja toda sua família com um único plano e descontos especiais.'
+    }
+  ]
+];
+
+const featuresVariations = [
+  ['Tranquilidade', 'Segurança', 'Transparência'],
+  ['Qualidade', 'Agilidade', 'Confiança'],
+  ['Excelência', 'Compromisso', 'Credibilidade'],
+  ['Atendimento Humanizado', 'Rede Credenciada', 'Preços Acessíveis'],
+  ['Cobertura Nacional', 'Sem Carência', 'Reembolso Garantido']
+];
+
+const metaDescriptions = [
+  'Encontre os melhores planos de saúde com cobertura completa e preços acessíveis. Atendimento personalizado e rede credenciada de qualidade.',
+  'Planos de saúde para você, sua família e sua empresa. Consulte valores e contrate online com as melhores operadoras do mercado.',
+  'Cotação de planos de saúde rápida e fácil. Compare preços, coberturas e escolha o melhor plano para suas necessidades.',
+  'Saúde de qualidade ao seu alcance. Planos individuais, familiares e empresariais com cobertura nacional e atendimento diferenciado.',
+  'Contrate seu plano de saúde com segurança. Acesso a consultas, exames e internações na melhor rede credenciada.'
+];
+
+const metaKeywords = [
+  'plano de saúde, saúde suplementar, convênio médico, plano familiar, plano empresarial',
+  'cotação plano de saúde, contratar plano de saúde, melhor plano de saúde, preço plano de saúde',
+  'plano de saúde individual, plano de saúde família, plano de saúde empresa, operadora de saúde',
+  'saúde, medicina, hospital, consulta médica, exames, internação, cirurgia',
+  'convênio médico, assistência médica, seguro saúde, cobertura médica, rede credenciada'
+];
+
+export function generateContentVariation(): ContentVariation {
+  const randomIndex = (arr: any[]) => Math.floor(Math.random() * arr.length);
+  
+  return {
+    heroTitle: heroTitles[randomIndex(heroTitles)],
+    heroSubtitle: heroSubtitles[randomIndex(heroSubtitles)],
+    ctaButton: ctaButtons[randomIndex(ctaButtons)],
+    sectionTitle: sectionTitles[randomIndex(sectionTitles)],
+    aboutTitle: aboutTitles[randomIndex(aboutTitles)],
+    aboutText: aboutTexts[randomIndex(aboutTexts)],
+    services: servicesVariations[randomIndex(servicesVariations)],
+    features: featuresVariations[randomIndex(featuresVariations)],
+    metaDescription: metaDescriptions[randomIndex(metaDescriptions)],
+    metaKeywords: metaKeywords[randomIndex(metaKeywords)]
+  };
+}
+
+// Gerar nomes de classes CSS únicos
+export function generateUniqueClassNames() {
+  const prefix = Math.random().toString(36).substring(2, 8);
+  return {
+    hero: `hero-${prefix}`,
+    services: `services-${prefix}`,
+    about: `about-${prefix}`,
+    footer: `footer-${prefix}`,
+    container: `container-${prefix}`,
+    card: `card-${prefix}`,
+    btn: `btn-${prefix}`
+  };
+}
+
+// Gerar nomes de arquivos únicos
+export function generateUniqueFileNames() {
+  const timestamp = Date.now().toString(36);
+  const random = Math.random().toString(36).substring(2, 10);
+  return {
+    css: `style-${timestamp}-${random}.css`,
+    js: `script-${timestamp}-${random}.js`
+  };
+}
+
