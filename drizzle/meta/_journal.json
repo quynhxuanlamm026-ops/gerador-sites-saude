@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1761504993226,
+      "tag": "0000_familiar_angel",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1761505193502,
+      "tag": "0001_abandoned_madripoor",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1761507204189,
+      "tag": "0002_regular_centennial",
+      "breakpoints": true
+    }
+  ]
+}

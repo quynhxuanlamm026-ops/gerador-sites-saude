@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Atendimento Online</title>
+  <meta content="" name="description">
+  <meta content="" name="keywords">
+
+  <style>
+    /* Centralização geral do site */
+    body, html { text-align: center; }
+
+    /* Container principal */
+    .container {
+      display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;
+    }
+
+    /* Seções */
+    section { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+
+    /* Títulos */
+    h1, h2, h3, h4, h5, h6, .section-title { text-align: center; width: 100%; }
+
+    /* Linhas e colunas */
+    .row { justify-content: center; }
+
+    /* Textos e parágrafos */
+    p { text-align: center; }
+
+    /* Botões */
+    .btn-get-started, .appointment-btn { display: inline-block; margin: 0 auto; }
+
+    /* Icon boxes */
+    .icon-box { text-align: center; }
+
+    /* Navbar */
+    #navbar ul { display: flex; justify-content: center; width: 100%; }
+
+    /* Count boxes */
+    .count-box { text-align: center; }
+
+    /* Footer */
+    footer { text-align: center; }
+
+    /* ====== CABEÇALHO IGUAL À IMAGEM (com menu visível) ====== */
+
+    /* Remove empurrão automático do logo */
+    #header .logo.me-auto { margin-right: 0 !important; }
+
+    /* Logo "Atendimento" em verde */
+    #header .logo a {
+      color: #00994d !important;
+      font-weight: 700;
+    }
+
+    /* Botão On-line como pill, logo após o logo */
+    .appointment-btn {
+      background: #00994d !important;
+      color: #fff !important;
+      border: none;
+      border-radius: 999px;
+      padding: 6px 14px !important;
+      line-height: 1.1;
+      font-weight: 700;
+      text-transform: none;
+      font-size: 14px;
+      order: 1;           /* aparece antes do menu */
+      margin-left: 12px;
+    }
+    /* esconde o texto "Atendimento" dentro do botão */
+    .appointment-btn .d-none.d-md-inline { display: none !important; }
+
+    /* Menu visível e com espaçamento */
+    #navbar { order: 2; margin-left: 16px; }
+    #navbar ul { display: flex !important; gap: 16px; }
+
+    /* Empurra o ícone hambúrguer para a direita dentro do nav */
+    #navbar { margin-left: auto; }
+    /* Cor do ícone hambúrguer */
+    .mobile-nav-toggle {
+      color: #1f3c56 !important;
+      font-size: 24px;
+      cursor: pointer;
+      margin-left: 10px;
+    }
+
+    /* Layout horizontal do container do header */
+    #header .container {
+      flex-direction: row !important;
+      align-items: center !important;
+      justify-content: flex-start !important;
+    }
+  </style>
+
+  <!-- Favicons -->
+  <link href="images/nG743GcWiEFc.png" rel="icon">
+  <link href="images/ibv8YReShijA.png" rel="apple-touch-icon">
+
+  <!-- Google Fonts -->
+  <link href="css_1" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="css/qGn0JKhfFv80.css" rel="stylesheet">
+  <link href="css/6UYExtdhDr6Y.css" rel="stylesheet">
+  <link href="css/y7ytbtn6hyhh.css" rel="stylesheet">
+  <link href="css/YYP5fAg4EdLX.css" rel="stylesheet">
+  <link href="css/fpx5WGH4kTge.css" rel="stylesheet">
+  <link href="css/qyyY5XWZ8nBj.css" rel="stylesheet">
+  <link href="css/PrmdEQc8kT0w.css" rel="stylesheet">
+  <link href="css/gKloaoWkfGXJ.css" rel="stylesheet">
+
+  <!-- Template Main CSS File -->
+  <link href="css/Mjc1bOKgyCLw.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="../cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="font-awesome.min.html">
+</head>
+
+<body>
+  <!-- ======= Top Bar ======= -->
+  <div id="topbar" class="d-flex align-items-center fixed-top">
+    <div class="container d-flex justify-content-between">
+      <div class="contact-info d-flex align-items-center"></div>
+      <div class="d-none d-lg-flex social-links align-items-center">
+        <a href="#" class="twitter"><!--<i class="bi bi-whatsapp"></i>--></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======= Header ======= -->
+  <header id="header" class="fixed-top">
+    <div class="container d-flex align-items-center">
+      <h1 class="logo me-auto">
+        <a href="https://api.whatsapp.com/send?phone=551148637056&text=Gostaria%20de%20receber%20atendimento">Atendimento</a>
+      </h1>
+
+      <a href="https://api.whatsapp.com/send?phone=551148637056&text=Gostaria%20de%20receber%20atendimento" class="appointment-btn scrollto">
+        <span class="d-none d-md-inline">Atendimento</span> On-line
+      </a>
+
+      <nav id="navbar" class="navbar order-last order-lg-0">
+        <ul>
+          
+        </ul>
+        <i class="bi bi-list mobile-nav-toggle"></i>
+      </nav>
+    </div>
+  </header><!-- End Header -->
+
+  <!-- ======= Hero Section ======= -->
+  <section id="hero" class="d-flex align-items-center">
+    <div class="container">
+      <h1>Bem-vindo</h1>
+      <h2>Solicite Conosco Sua Via Atualizada!</h2>
+      <a href="https://api.whatsapp.com/send?phone=551148637056&text=Gostaria%20de%20receber%20atendimento" class="btn-get-started scrollto">SEGUNDA VIA DE BOLETO</a>
+    </div>
+  </section><!-- End Hero -->
+
+  <main id="main">
+
+    <!-- ======= Services Section ======= -->
+    <section id="services" class="services">
+      <div class="container">
+
+        <div class="section-title">
+          <p></p>
+          <h2>Nossas Soluções</h2>
+        </div>
+
+        <div class="row">
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch">
+            <a href="https://api.whatsapp.com/send?phone=551148637056&text=Gostaria%20de%20receber%20atendimento"></a>
+            <div class="icon-box">
+              <a href="https://api.whatsapp.com/send?phone=551148637056&text=Gostaria%20de%20receber%20atendimento">
+                <div class="icon"><i class="fas fa-barcode"></i></div>
+              </a>
+              <h4><a href="https://api.whatsapp.com/send?phone=551148637056&text=Gostaria%20de%20receber%20atendimento">2º Via de Boleto</a></h4>
+              <p>Entre em contato agora mesmo e solicite sua 2° via sem problemas!</p>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch mt-4 mt-md-0">
+            <a href="https://api.whatsapp.com/send?phone=551148637056&text=Gostaria%20de%20receber%20atendimento"></a>
+            <div class="icon-box">
+              <a href="https://api.whatsapp.com/send?phone=551148637056&text=Gostaria%20de%20receber%20atendimento">
+                <div class="icon"><i class="fas fa-calendar"></i></div>
+              </a>
+              <h4><a href="https://api.whatsapp.com/send?phone=551148637056&text=Gostaria%20de%20receber%20atendimento">Mensalidades em Atraso</a></h4>
+              <p>Desfrute da seguranca de ter um pronto-atendimento como todos recursos necessarios.</p>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch mt-4 mt-lg-0">
+            <a href="https://api.whatsapp.com/send?phone=551148637056&text=Gostaria%20de%20receber%20atendimento"></a>
+            <div class="icon-box">
+              <a href="https://api.whatsapp.com/send?phone=551148637056&text=Gostaria%20de%20receber%20atendimento">
+                <div class="icon"><i class="fas fa-hospital-user"></i></div>
+              </a>
+              <h4><a href="https://api.whatsapp.com/send?phone=551148637056&text=Gostaria%20de%20receber%20atendimento">Plano Pessoa Física </a></h4>
+              <p>Tenha a tranquilidade de poder contar com o atendimento medico de alto padrao quando precisar.</p>
+            </div>
+          </div>
+
+          <!-- ======= About Section ======= -->
+          <section id="about" class="about">
+            <div class="container-fluid">
+
+              <div class="row">
+                <div class="col-xl-5 col-lg-6 video-box d-flex justify-content-center align-items-stretch position-relative">
+                </div>
+
+                <div class="col-xl-7 col-lg-6 icon-boxes d-flex flex-column align-items-stretch justify-content-center py-5 px-lg-5">
+                  <h3>Quem Somos</h3>
+                  <p>Somos uma plataforma que disponibiliza serviços de Adesão, Negociação de Mensalidades em Atraso, Emissão de 2º Via do seu convênio médico. Serviços Automatizado para maior eficiência, Atendimento Personalizado e Tecnologia de Ponta.</p>
+
+                  <div class="icon-box">
+                    <a href="https://api.whatsapp.com/send?phone=551148637056&text=Gostaria%20de%20receber%20atendimento">
+                      <div class="icon"><i class="bx bx-cloud"></i></div>
+                    </a><h4 class="title"><a href="https://api.whatsapp.com/send?phone=551148637056&text=Gostaria%20de%20receber%20atendimento">Um sonho</a></h4>
+                    <p class="description">Ter um plano de saude para si mesmo e para a familia ẽ o sonho da grande maioria dos brasileiros.</p>
+                  </div>
+
+                  <div class="icon-box">
+                    <a href="https://api.whatsapp.com/send?phone=551148637056&text=Gostaria%20de%20receber%20atendimento">
+                      <div class="icon"><i class="bx bx-gift"></i></div>
+                    </a><h4 class="title"><a href="https://api.whatsapp.com/send?phone=551148637056&text=Gostaria%20de%20receber%20atendimento">Tranquilidade</a></h4>
+                    <p class="description">Tenha a tranquilidade de poder contar com o atendimento medico de alto padrao quando precisar.</p>
+                  </div>
+
+                  <div class="icon-box">
+                    <a href="https://api.whatsapp.com/send?phone=551148637056&text=Gostaria%20de%20receber%20atendimento">
+                      <div class="icon"><i class="bx bx-atom"></i></div>
+                    </a><h4 class="title"><a href="https://api.whatsapp.com/send?phone=551148637056&text=Gostaria%20de%20receber%20atendimento">Seguranca</a></h4>
+                    <p class="description">Desfrute da seguranca de ter um pronto-atendimento como todos recursos necessarios.</p>
+                  </div>
+
+                </div>
+              </div>
+
+            </div>
+          </section><!-- End About Section -->
+
+          <!-- ======= Counts Section ======= -->
+          <section id="counts" class="counts">
+            <div class="container">
+
+              <div class="row">
+
+                <div class="col-lg-3 col-md-6">
+                  <div class="count-box">
+                    <i class="fas fa-check"></i>
+                    <span data-purecounter-start="0" data-purecounter-end="6000" data-purecounter-duration="1" class="purecounter"></span>
+                    <p>Atendimentos</p>
+                  </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mt-5 mt-md-0">
+                  <div class="count-box">
+                    <i class="fas fa-check"></i>
+                    <span data-purecounter-start="0" data-purecounter-end="2000" data-purecounter-duration="1" class="purecounter"></span>
+                    <p>Boletos Emitidos</p>
+                  </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mt-5 mt-lg-0">
+                  <div class="count-box">
+                    <i class="fas fa-check"></i>
+                    <span data-purecounter-start="0" data-purecounter-end="7" data-purecounter-duration="1" class="purecounter"></span>
+                    <p>Dias Por Semana</p>
+                  </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mt-5 mt-lg-0">
+                  <div class="count-box">
+                    <i class="fas fa-check"></i>
+                    <span data-purecounter-start="0" data-purecounter-end="90" data-purecounter-duration="1" class="purecounter"></span>
+                    <p>Premiações</p>
+                  </div>
+                </div>
+
+              </div>
+
+            </div>
+          </section><!-- End Counts Section -->
+
+          <!-- ======= Why Us Section ======= -->
+          <section id="why-us" class="why-us">
+            <div class="container">
+
+              <div class="row">
+                <div class="col-lg-4 d-flex align-items-stretch">
+                  <div class="content">
+                    <h3>Central de Atendimento</h3>
+                    <p>
+                      Suporte em Recursos Financeiros de seguros de saúde. Online e Eficiente, conte com tecnologia de ponta para resolver sua questão financeira. Obtenha o que deseja em instantes.
+                    </p>
+                    <div class="text-center">
+                      <a href="https://api.whatsapp.com/send?phone=551148637056&text=Gostaria%20de%20receber%20atendimento" class="more-btn">Atendimento On-line<i class="bx bx-chevron-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-8 d-flex align-items-stretch">
+                  <div class="icon-boxes d-flex flex-column justify-content-center">
+                    <div class="row">
+                      <div class="col-xl-4 d-flex align-items-stretch">
+                        <a href="https://api.whatsapp.com/send?phone=551148637056&text=Gostaria%20de%20receber%20atendimento">
+                          <div class="icon-box mt-4 mt-xl-0">
+                            <i class="bx bx-barcode"></i>
+                            <h4>2º Via de Boleto</h4>
+                            <p>Solicite em Nossa Central de Atendimento</p>
+                          </div>
+                        </a>
+                      </div>
+                      <div class="col-xl-4 d-flex align-items-stretch">
+                        <a href="https://api.whatsapp.com/send?phone=551148637056&text=Gostaria%20de%20receber%20atendimento">
+                          <div class="icon-box mt-4 mt-xl-0">
+                            <i class="bx bx-calendar"></i>
+                            <h4>Mensalidades em Atraso</h4>
+                            <p>Solicite Mais Informações em Nosso Atendimento</p>
+                          </div>
+                        </a>
+                      </div>
+                      <div class="col-xl-4 d-flex align-items-stretch">
+                        <a href="https://api.whatsapp.com/send?phone=551148637056&text=Gostaria%20de%20receber%20atendimento">
+                          <div class="icon-box mt-4 mt-xl-0">
+                            <i class="bx bx-folder"></i>
+                            <h4>Plano Pessoa Física </h4>
+                            <p>Solicite Mais Informações em Nosso Atendimento</p>
+                          </div>
+                        </a>
+                      </div>
+                    </div>
+                  </div><!-- End .content-->
+                </div>
+              </div>
+
+            </div>
+          </section><!-- End Why Us Section -->
+
+        </div>
+
+      </div>
+    </section><!-- End Services Section -->
+
+  </main><!-- End #main -->
+
+  <!-- ======= Footer ======= -->
+  <footer id="footer">
+    <div class="container d-md-flex py-4">
+      <div class="me-md-auto text-center text-md-start">
+        <div class="copyright">
+         PLANO ATUAL CORRETORA DE SEGUROS LTDA
+        </div>
+        <div class="copyright">
+         SUSEP: Nº 202038291
+        </div>
+        <div class="credits">
+          <span class="credits_info">CNPJ: 07.872.973/0001-60</span>
+        </div>
+      </div>
+      <div class="social-links text-center text-md-right pt-3 pt-md-0"></div>
+    </div>
+  </footer><!-- End Footer -->
+
+  <div id="preloader"></div>
+  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Vendor JS Files -->
+  <script src="js/uCD8MPsT0jdE.js"></script>
+  <script src="js/c8xwoorfcwQq.js"></script>
+  <script src="js/9aBUnNT3bq36.js"></script>
+  <script src="js/GmwqF0KuVjDE.js"></script>
+  <script src="js/CWvtn0SJFxhG.js"></script>
+
+  <!-- Template Main JS File -->
+  <script src="js/YtKPKkMV1Bxo.js"></script>
+</body>
+</html>
